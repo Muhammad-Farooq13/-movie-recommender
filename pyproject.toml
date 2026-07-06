@@ -1,0 +1,16 @@
+[project]
+name = "movie-recommender"
+version = "1.0.0"
+description = "Matrix factorization collaborative filtering (from-scratch SGD) over the real MovieLens 1M dataset, served via FastAPI."
+authors = [{ name = "Muhammad Farooq Shafi", email = "mfarooqsgafee333@gmail.com" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

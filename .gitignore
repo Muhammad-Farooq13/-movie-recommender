@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Data & model artifacts (regenerated via `make train`)
+data/raw/*.csv
+models/*.npz
+artifacts/*.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Env files
+.env
+*.env.local

@@ -1,0 +1,29 @@
+source:
+  base_url: "https://raw.githubusercontent.com/khanhnamle1994/movielens/master"
+  raw_dir: "data/raw"
+  files:
+    ratings: "ratings.csv"
+    movies: "movies.csv"
+    users: "users.csv"
+
+split:
+  test_size_per_user: 0.2
+  random_seed: 42
+  relevance_threshold: 4  # rating >= 4 counts as "relevant" for precision/recall@K
+
+model:
+  n_factors: 20
+  n_epochs: 15
+  learning_rate: 0.01
+  regularization: 0.05
+  random_seed: 42
+  factors_path: "models/mf_factors.npz"
+  metrics_path: "artifacts/metrics.json"
+
+evaluation:
+  top_k: 10
+  n_eval_users: 1000  # sample size for precision/recall@K (full 6040 users would be slow to fully re-score)
+
+api:
+  host: "0.0.0.0"
+  port: 8000
